@@ -2,13 +2,13 @@
   "schema": 1,
   "rom_name": "AOSP Erhu / Guitar",
   "base_version": "v1.1",
-  "version": "v1.1",
-  "version_code": 0,
-  "date": "2026-12-10",
-  "changelog": "Base ROM v1.1.",
-  "url": "",
-  "sha256": "",
-  "size": 0,
+  "version": "v1.1.1",
+  "version_code": 1,
+  "date": "2026-12-14",
+  "changelog": "- Added Charging limit in Settings -> Battery (Off, 70%, 80%, 85%, 90%, 95%)\n- Added Double tap status bar to sleep and Double tap home screen to sleep in Settings -> System -> Gestures\n- Fixed three-finger screenshot scrolling underlying apps while swiping\n- Added Updater settings menu (auto-check toggle, local .zip install, revert to base ROM)",
+  "url": "https://github.com/cutefishaep/AOSP-ERHU-GUITAR/releases/download/patch-v1.1.1/patch-v1.1.1.zip",
+  "sha256": "ad1e16c5f4cd26d50f0f3243b95a6b1ba101162886293a46a2f33f1c71d82739",
+  "size": 30908355,
   "devices": {
     "erhu": {
       "enabled": true
